@@ -215,7 +215,7 @@ curl http://127.0.0.1:8080/healthz
 
 ### Colab T4
 
-Open `notebooks/MES_QA_TRACE_Colab_T4_SELFCONTAINED.ipynb`,
+Open `notebooks/MES_QA_TRACE_Colab_T4_Full.ipynb`,
 Runtime > Change runtime type > T4 GPU, Run all.
 
 ### API examples
