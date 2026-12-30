@@ -1,0 +1,108 @@
+{
+  "ruleset_version": "1.0.0",
+  "effective_from": "2026-12-30",
+  "effective_to": null,
+  "note": "Versioned rule config. Changing a rule requires a new rule version and ruleset version; historical audit packs keep the version they were produced with. Severity is a triage ranking, not a measured risk probability.",
+  "rules": [
+    {
+      "rule_id": "MESQA-001",
+      "defect_type": "missing_test_cert",
+      "version": "1.0.0",
+      "effective_from": "2026-12-30",
+      "effective_to": null,
+      "enabled": true,
+      "severity": 9,
+      "description": "Test report has a certificate id"
+    },
+    {
+      "rule_id": "MESQA-002",
+      "defect_type": "orphaned_report",
+      "version": "1.0.0",
+      "effective_from": "2026-12-30",
+      "effective_to": null,
+      "enabled": true,
+      "severity": 7,
+      "description": "Test report links to a BOQ item in the contract"
+    },
+    {
+      "rule_id": "MESQA-003",
+      "defect_type": "expired_calibration",
+      "version": "1.0.0",
+      "effective_from": "2026-12-30",
+      "effective_to": null,
+      "enabled": true,
+      "severity": 8,
+      "description": "Calibration valid on test date"
+    },
+    {
+      "rule_id": "MESQA-004",
+      "defect_type": "duplicate_photo_hash",
+      "version": "1.0.0",
+      "effective_from": "2026-12-30",
+      "effective_to": null,
+      "enabled": true,
+      "severity": 8,
+      "description": "Photo hash not reused across records"
+    },
+    {
+      "rule_id": "MESQA-005",
+      "defect_type": "quantity_over_contract",
+      "version": "1.0.0",
+      "effective_from": "2026-12-30",
+      "effective_to": null,
+      "enabled": true,
+      "severity": 9,
+      "description": "Quantity does not exceed contract quantity"
+    },
+    {
+      "rule_id": "MESQA-006",
+      "defect_type": "missing_signoff",
+      "version": "1.0.0",
+      "effective_from": "2026-12-30",
+      "effective_to": null,
+      "enabled": true,
+      "severity": 8,
+      "description": "Approval carries a sign-off"
+    },
+    {
+      "rule_id": "MESQA-007",
+      "defect_type": "test_after_acceptance",
+      "version": "1.0.0",
+      "effective_from": "2026-12-30",
+      "effective_to": null,
+      "enabled": true,
+      "severity": 9,
+      "description": "Test date not after acceptance date"
+    },
+    {
+      "rule_id": "MESQA-008",
+      "defect_type": "missing_diary",
+      "version": "1.0.0",
+      "effective_from": "2026-12-30",
+      "effective_to": null,
+      "enabled": true,
+      "severity": 5,
+      "description": "Site diary present for work item"
+    },
+    {
+      "rule_id": "MESQA-009",
+      "defect_type": "reused_batch_conflict",
+      "version": "1.0.0",
+      "effective_from": "2026-12-30",
+      "effective_to": null,
+      "enabled": true,
+      "severity": 8,
+      "description": "Batch id not reused with conflicting material/project"
+    },
+    {
+      "rule_id": "MESQA-010",
+      "defect_type": "incomplete_handover",
+      "version": "1.0.0",
+      "effective_from": "2026-12-30",
+      "effective_to": null,
+      "enabled": true,
+      "severity": 6,
+      "description": "Handover checklist complete"
+    }
+  ]
+}

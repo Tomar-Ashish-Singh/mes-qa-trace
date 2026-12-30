@@ -1,0 +1,1074 @@
+{
+  "generated_by": "MES-QA TRACE prototype (synthetic data)",
+  "metrics": {
+    "ruleset_version": "1.0.0",
+    "projects": 3,
+    "boq_items": 50,
+    "evidence_records": 200,
+    "seeded_defects": 30,
+    "detections": 30,
+    "true_positives": 30,
+    "false_positives": 0,
+    "false_negatives": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "clean_records": 170,
+    "false_positive_rate_on_clean": 0.0,
+    "per_defect_type": {
+      "missing_test_cert": {
+        "seeded": 3,
+        "detected": 3,
+        "true_positives": 3,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "orphaned_report": {
+        "seeded": 3,
+        "detected": 3,
+        "true_positives": 3,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "expired_calibration": {
+        "seeded": 3,
+        "detected": 3,
+        "true_positives": 3,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "duplicate_photo_hash": {
+        "seeded": 3,
+        "detected": 3,
+        "true_positives": 3,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "quantity_over_contract": {
+        "seeded": 3,
+        "detected": 3,
+        "true_positives": 3,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "missing_signoff": {
+        "seeded": 3,
+        "detected": 3,
+        "true_positives": 3,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "test_after_acceptance": {
+        "seeded": 3,
+        "detected": 3,
+        "true_positives": 3,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "missing_diary": {
+        "seeded": 3,
+        "detected": 3,
+        "true_positives": 3,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "reused_batch_conflict": {
+        "seeded": 3,
+        "detected": 3,
+        "true_positives": 3,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "incomplete_handover": {
+        "seeded": 3,
+        "detected": 3,
+        "true_positives": 3,
+        "precision": 1.0,
+        "recall": 1.0
+      }
+    },
+    "hash_chain_valid_on_original": true,
+    "tamper_test": {
+      "tampered_record": "EV-0011",
+      "detected": true,
+      "records_flagged": [
+        "EV-0011"
+      ]
+    },
+    "repeatability": {
+      "identical_output_hash": true,
+      "output_hash": "68105e68e64a5f2cdd399e7001afa90f5fd0abd23c217bbd7623c595e4591fda"
+    }
+  },
+  "exceptions_ranked": [
+    {
+      "record_id": "EV-0009",
+      "defect_type": "quantity_over_contract",
+      "boq_id": "BOQ-003",
+      "project_id": "P3",
+      "severity": 9,
+      "detail": "Quantity 224 exceeds contract 174",
+      "rule_id": "MESQA-005",
+      "rule_version": "1.0.0",
+      "ruleset_version": "1.0.0"
+    },
+    {
+      "record_id": "EV-0013",
+      "defect_type": "quantity_over_contract",
+      "boq_id": "BOQ-004",
+      "project_id": "P1",
+      "severity": 9,
+      "detail": "Quantity 261 exceeds contract 211",
+      "rule_id": "MESQA-005",
+      "rule_version": "1.0.0",
+      "ruleset_version": "1.0.0"
+    },
+    {
+      "record_id": "EV-0017",
+      "defect_type": "quantity_over_contract",
+      "boq_id": "BOQ-005",
+      "project_id": "P2",
+      "severity": 9,
+      "detail": "Quantity 298 exceeds contract 248",
+      "rule_id": "MESQA-005",
+      "rule_version": "1.0.0",
+      "ruleset_version": "1.0.0"
+    },
+    {
+      "record_id": "EV-0022",
+      "defect_type": "missing_test_cert",
+      "boq_id": "BOQ-006",
+      "project_id": "P3",
+      "severity": 9,
+      "detail": "Test report has no certificate id",
+      "rule_id": "MESQA-001",
+      "rule_version": "1.0.0",
+      "ruleset_version": "1.0.0"
+    },
+    {
+      "record_id": "EV-0026",
+      "defect_type": "missing_test_cert",
+      "boq_id": "BOQ-007",
+      "project_id": "P1",
+      "severity": 9,
+      "detail": "Test report has no certificate id",
+      "rule_id": "MESQA-001",
+      "rule_version": "1.0.0",
+      "ruleset_version": "1.0.0"
+    },
+    {
+      "record_id": "EV-0030",
+      "defect_type": "missing_test_cert",
+      "boq_id": "BOQ-008",
+      "project_id": "P2",
+      "severity": 9,
+      "detail": "Test report has no certificate id",
+      "rule_id": "MESQA-001",
+      "rule_version": "1.0.0",
+      "ruleset_version": "1.0.0"
+    },
+    {
+      "record_id": "EV-0058",
+      "defect_type": "test_after_acceptance",
+      "boq_id": "BOQ-015",
+      "project_id": "P3",
+      "severity": 9,
+      "detail": "Test 2026-10-06 after acceptance 2026-09-29",
+      "rule_id": "MESQA-007",
+      "rule_version": "1.0.0",
+      "ruleset_version": "1.0.0"
+    },
+    {
+      "record_id": "EV-0062",
+      "defect_type": "test_after_acceptance",
+      "boq_id": "BOQ-016",
+      "project_id": "P1",
+      "severity": 9,
+      "detail": "Test 2026-10-08 after acceptance 2026-10-01",
+      "rule_id": "MESQA-007",
+      "rule_version": "1.0.0",
+      "ruleset_version": "1.0.0"
+    },
+    {
+      "record_id": "EV-0066",
+      "defect_type": "test_after_acceptance",
+      "boq_id": "BOQ-017",
+      "project_id": "P2",
+      "severity": 9,
+      "detail": "Test 2026-10-10 after acceptance 2026-10-03",
+      "rule_id": "MESQA-007",
+      "rule_version": "1.0.0",
+      "ruleset_version": "1.0.0"
+    },
+    {
+      "record_id": "EV-0008",
+      "defect_type": "missing_signoff",
+      "boq_id": "BOQ-002",
+      "project_id": "P2",
+      "severity": 8,
+      "detail": "Approval has no sign-off",
+      "rule_id": "MESQA-006",
+      "rule_version": "1.0.0",
+      "ruleset_version": "1.0.0"
+    },
+    {
+      "record_id": "EV-0020",
+      "defect_type": "duplicate_photo_hash",
+      "boq_id": "BOQ-005",
+      "project_id": "P2",
+      "severity": 8,
+      "detail": "Photo hash duplicates EV-0004",
+      "rule_id": "MESQA-004",
+      "rule_version": "1.0.0",
+      "ruleset_version": "1.0.0"
+    },
+    {
+      "record_id": "EV-0024",
+      "defect_type": "missing_signoff",
+      "boq_id": "BOQ-006",
+      "project_id": "P3",
+      "severity": 8,
+      "detail": "Approval has no sign-off",
+      "rule_id": "MESQA-006",
+      "rule_version": "1.0.0",
+      "ruleset_version": "1.0.0"
+    },
+    {
+      "record_id": "EV-0036",
+      "defect_type": "duplicate_photo_hash",
+      "boq_id": "BOQ-009",
+      "project_id": "P3",
+      "severity": 8,
+      "detail": "Photo hash duplicates EV-0004",
+      "rule_id": "MESQA-004",
+      "rule_version": "1.0.0",
+      "ruleset_version": "1.0.0"
+    },
+    {
+      "record_id": "EV-0040",
+      "defect_type": "missing_signoff",
+      "boq_id": "BOQ-010",
+      "project_id": "P1",
+      "severity": 8,
+      "detail": "Approval has no sign-off",
+      "rule_id": "MESQA-006",
+      "rule_version": "1.0.0",
+      "ruleset_version": "1.0.0"
+    },
+    {
+      "record_id": "EV-0046",
+      "defect_type": "expired_calibration",
+      "boq_id": "BOQ-012",
+      "project_id": "P3",
+      "severity": 8,
+      "detail": "Calibration expired 2026-08-29 before test 2026-09-03",
+      "rule_id": "MESQA-003",
+      "rule_version": "1.0.0",
+      "ruleset_version": "1.0.0"
+    },
+    {
+      "record_id": "EV-0050",
+      "defect_type": "expired_calibration",
+      "boq_id": "BOQ-013",
+      "project_id": "P1",
+      "severity": 8,
+      "detail": "Calibration expired 2026-08-31 before test 2026-09-05",
+      "rule_id": "MESQA-003",
+      "rule_version": "1.0.0",
+      "ruleset_version": "1.0.0"
+    },
+    {
+      "record_id": "EV-0052",
+      "defect_type": "duplicate_photo_hash",
+      "boq_id": "BOQ-013",
+      "project_id": "P1",
+      "severity": 8,
+      "detail": "Photo hash duplicates EV-0004",
+      "rule_id": "MESQA-004",
+      "rule_version": "1.0.0",
+      "ruleset_version": "1.0.0"
+    },
+    {
+      "record_id": "EV-0054",
+      "defect_type": "expired_calibration",
+      "boq_id": "BOQ-014",
+      "project_id": "P2",
+      "severity": 8,
+      "detail": "Calibration expired 2026-09-02 before test 2026-09-07",
+      "rule_id": "MESQA-003",
+      "rule_version": "1.0.0",
+      "ruleset_version": "1.0.0"
+    },
+    {
+      "record_id": "EV-0081",
+      "defect_type": "reused_batch_conflict",
+      "boq_id": "BOQ-021",
+      "project_id": "P3",
+      "severity": 8,
+      "detail": "Batch BATCH-002 already used in P2 as steel",
+      "rule_id": "MESQA-009",
+      "rule_version": "1.0.0",
+      "ruleset_version": "1.0.0"
+    },
+    {
+      "record_id": "EV-0085",
+      "defect_type": "reused_batch_conflict",
+      "boq_id": "BOQ-022",
+      "project_id": "P1",
+      "severity": 8,
+      "detail": "Batch BATCH-002 already used in P2 as steel",
+      "rule_id": "MESQA-009",
+      "rule_version": "1.0.0",
+      "ruleset_version": "1.0.0"
+    },
+    {
+      "record_id": "EV-0089",
+      "defect_type": "reused_batch_conflict",
+      "boq_id": "BOQ-023",
+      "project_id": "P2",
+      "severity": 8,
+      "detail": "Batch BATCH-002 already used in P2 as steel",
+      "rule_id": "MESQA-009",
+      "rule_version": "1.0.0",
+      "ruleset_version": "1.0.0"
+    },
+    {
+      "record_id": "EV-0034",
+      "defect_type": "orphaned_report",
+      "boq_id": "BOQ-999",
+      "project_id": "P3",
+      "severity": 7,
+      "detail": "BOQ BOQ-999 not in contract BOQ list",
+      "rule_id": "MESQA-002",
+      "rule_version": "1.0.0",
+      "ruleset_version": "1.0.0"
+    },
+    {
+      "record_id": "EV-0038",
+      "defect_type": "orphaned_report",
+      "boq_id": "BOQ-999",
+      "project_id": "P1",
+      "severity": 7,
+      "detail": "BOQ BOQ-999 not in contract BOQ list",
+      "rule_id": "MESQA-002",
+      "rule_version": "1.0.0",
+      "ruleset_version": "1.0.0"
+    },
+    {
+      "record_id": "EV-0042",
+      "defect_type": "orphaned_report",
+      "boq_id": "BOQ-999",
+      "project_id": "P2",
+      "severity": 7,
+      "detail": "BOQ BOQ-999 not in contract BOQ list",
+      "rule_id": "MESQA-002",
+      "rule_version": "1.0.0",
+      "ruleset_version": "1.0.0"
+    },
+    {
+      "record_id": "EV-0016",
+      "defect_type": "incomplete_handover",
+      "boq_id": "BOQ-004",
+      "project_id": "P1",
+      "severity": 6,
+      "detail": "Handover checklist 14/20",
+      "rule_id": "MESQA-010",
+      "rule_version": "1.0.0",
+      "ruleset_version": "1.0.0"
+    },
+    {
+      "record_id": "EV-0032",
+      "defect_type": "incomplete_handover",
+      "boq_id": "BOQ-008",
+      "project_id": "P2",
+      "severity": 6,
+      "detail": "Handover checklist 14/20",
+      "rule_id": "MESQA-010",
+      "rule_version": "1.0.0",
+      "ruleset_version": "1.0.0"
+    },
+    {
+      "record_id": "EV-0048",
+      "defect_type": "incomplete_handover",
+      "boq_id": "BOQ-012",
+      "project_id": "P3",
+      "severity": 6,
+      "detail": "Handover checklist 14/20",
+      "rule_id": "MESQA-010",
+      "rule_version": "1.0.0",
+      "ruleset_version": "1.0.0"
+    },
+    {
+      "record_id": "EV-0012",
+      "defect_type": "missing_diary",
+      "boq_id": "BOQ-003",
+      "project_id": "P3",
+      "severity": 5,
+      "detail": "Site diary missing for this work item",
+      "rule_id": "MESQA-008",
+      "rule_version": "1.0.0",
+      "ruleset_version": "1.0.0"
+    },
+    {
+      "record_id": "EV-0028",
+      "defect_type": "missing_diary",
+      "boq_id": "BOQ-007",
+      "project_id": "P1",
+      "severity": 5,
+      "detail": "Site diary missing for this work item",
+      "rule_id": "MESQA-008",
+      "rule_version": "1.0.0",
+      "ruleset_version": "1.0.0"
+    },
+    {
+      "record_id": "EV-0044",
+      "defect_type": "missing_diary",
+      "boq_id": "BOQ-011",
+      "project_id": "P2",
+      "severity": 5,
+      "detail": "Site diary missing for this work item",
+      "rule_id": "MESQA-008",
+      "rule_version": "1.0.0",
+      "ruleset_version": "1.0.0"
+    }
+  ],
+  "exceptions_by_project": {
+    "P3": [
+      {
+        "record_id": "EV-0009",
+        "defect_type": "quantity_over_contract",
+        "boq_id": "BOQ-003",
+        "project_id": "P3",
+        "severity": 9,
+        "detail": "Quantity 224 exceeds contract 174",
+        "rule_id": "MESQA-005",
+        "rule_version": "1.0.0",
+        "ruleset_version": "1.0.0"
+      },
+      {
+        "record_id": "EV-0022",
+        "defect_type": "missing_test_cert",
+        "boq_id": "BOQ-006",
+        "project_id": "P3",
+        "severity": 9,
+        "detail": "Test report has no certificate id",
+        "rule_id": "MESQA-001",
+        "rule_version": "1.0.0",
+        "ruleset_version": "1.0.0"
+      },
+      {
+        "record_id": "EV-0058",
+        "defect_type": "test_after_acceptance",
+        "boq_id": "BOQ-015",
+        "project_id": "P3",
+        "severity": 9,
+        "detail": "Test 2026-10-06 after acceptance 2026-09-29",
+        "rule_id": "MESQA-007",
+        "rule_version": "1.0.0",
+        "ruleset_version": "1.0.0"
+      },
+      {
+        "record_id": "EV-0024",
+        "defect_type": "missing_signoff",
+        "boq_id": "BOQ-006",
+        "project_id": "P3",
+        "severity": 8,
+        "detail": "Approval has no sign-off",
+        "rule_id": "MESQA-006",
+        "rule_version": "1.0.0",
+        "ruleset_version": "1.0.0"
+      },
+      {
+        "record_id": "EV-0036",
+        "defect_type": "duplicate_photo_hash",
+        "boq_id": "BOQ-009",
+        "project_id": "P3",
+        "severity": 8,
+        "detail": "Photo hash duplicates EV-0004",
+        "rule_id": "MESQA-004",
+        "rule_version": "1.0.0",
+        "ruleset_version": "1.0.0"
+      },
+      {
+        "record_id": "EV-0046",
+        "defect_type": "expired_calibration",
+        "boq_id": "BOQ-012",
+        "project_id": "P3",
+        "severity": 8,
+        "detail": "Calibration expired 2026-08-29 before test 2026-09-03",
+        "rule_id": "MESQA-003",
+        "rule_version": "1.0.0",
+        "ruleset_version": "1.0.0"
+      },
+      {
+        "record_id": "EV-0081",
+        "defect_type": "reused_batch_conflict",
+        "boq_id": "BOQ-021",
+        "project_id": "P3",
+        "severity": 8,
+        "detail": "Batch BATCH-002 already used in P2 as steel",
+        "rule_id": "MESQA-009",
+        "rule_version": "1.0.0",
+        "ruleset_version": "1.0.0"
+      },
+      {
+        "record_id": "EV-0034",
+        "defect_type": "orphaned_report",
+        "boq_id": "BOQ-999",
+        "project_id": "P3",
+        "severity": 7,
+        "detail": "BOQ BOQ-999 not in contract BOQ list",
+        "rule_id": "MESQA-002",
+        "rule_version": "1.0.0",
+        "ruleset_version": "1.0.0"
+      },
+      {
+        "record_id": "EV-0048",
+        "defect_type": "incomplete_handover",
+        "boq_id": "BOQ-012",
+        "project_id": "P3",
+        "severity": 6,
+        "detail": "Handover checklist 14/20",
+        "rule_id": "MESQA-010",
+        "rule_version": "1.0.0",
+        "ruleset_version": "1.0.0"
+      },
+      {
+        "record_id": "EV-0012",
+        "defect_type": "missing_diary",
+        "boq_id": "BOQ-003",
+        "project_id": "P3",
+        "severity": 5,
+        "detail": "Site diary missing for this work item",
+        "rule_id": "MESQA-008",
+        "rule_version": "1.0.0",
+        "ruleset_version": "1.0.0"
+      }
+    ],
+    "P1": [
+      {
+        "record_id": "EV-0013",
+        "defect_type": "quantity_over_contract",
+        "boq_id": "BOQ-004",
+        "project_id": "P1",
+        "severity": 9,
+        "detail": "Quantity 261 exceeds contract 211",
+        "rule_id": "MESQA-005",
+        "rule_version": "1.0.0",
+        "ruleset_version": "1.0.0"
+      },
+      {
+        "record_id": "EV-0026",
+        "defect_type": "missing_test_cert",
+        "boq_id": "BOQ-007",
+        "project_id": "P1",
+        "severity": 9,
+        "detail": "Test report has no certificate id",
+        "rule_id": "MESQA-001",
+        "rule_version": "1.0.0",
+        "ruleset_version": "1.0.0"
+      },
+      {
+        "record_id": "EV-0062",
+        "defect_type": "test_after_acceptance",
+        "boq_id": "BOQ-016",
+        "project_id": "P1",
+        "severity": 9,
+        "detail": "Test 2026-10-08 after acceptance 2026-10-01",
+        "rule_id": "MESQA-007",
+        "rule_version": "1.0.0",
+        "ruleset_version": "1.0.0"
+      },
+      {
+        "record_id": "EV-0040",
+        "defect_type": "missing_signoff",
+        "boq_id": "BOQ-010",
+        "project_id": "P1",
+        "severity": 8,
+        "detail": "Approval has no sign-off",
+        "rule_id": "MESQA-006",
+        "rule_version": "1.0.0",
+        "ruleset_version": "1.0.0"
+      },
+      {
+        "record_id": "EV-0050",
+        "defect_type": "expired_calibration",
+        "boq_id": "BOQ-013",
+        "project_id": "P1",
+        "severity": 8,
+        "detail": "Calibration expired 2026-08-31 before test 2026-09-05",
+        "rule_id": "MESQA-003",
+        "rule_version": "1.0.0",
+        "ruleset_version": "1.0.0"
+      },
+      {
+        "record_id": "EV-0052",
+        "defect_type": "duplicate_photo_hash",
+        "boq_id": "BOQ-013",
+        "project_id": "P1",
+        "severity": 8,
+        "detail": "Photo hash duplicates EV-0004",
+        "rule_id": "MESQA-004",
+        "rule_version": "1.0.0",
+        "ruleset_version": "1.0.0"
+      },
+      {
+        "record_id": "EV-0085",
+        "defect_type": "reused_batch_conflict",
+        "boq_id": "BOQ-022",
+        "project_id": "P1",
+        "severity": 8,
+        "detail": "Batch BATCH-002 already used in P2 as steel",
+        "rule_id": "MESQA-009",
+        "rule_version": "1.0.0",
+        "ruleset_version": "1.0.0"
+      },
+      {
+        "record_id": "EV-0038",
+        "defect_type": "orphaned_report",
+        "boq_id": "BOQ-999",
+        "project_id": "P1",
+        "severity": 7,
+        "detail": "BOQ BOQ-999 not in contract BOQ list",
+        "rule_id": "MESQA-002",
+        "rule_version": "1.0.0",
+        "ruleset_version": "1.0.0"
+      },
+      {
+        "record_id": "EV-0016",
+        "defect_type": "incomplete_handover",
+        "boq_id": "BOQ-004",
+        "project_id": "P1",
+        "severity": 6,
+        "detail": "Handover checklist 14/20",
+        "rule_id": "MESQA-010",
+        "rule_version": "1.0.0",
+        "ruleset_version": "1.0.0"
+      },
+      {
+        "record_id": "EV-0028",
+        "defect_type": "missing_diary",
+        "boq_id": "BOQ-007",
+        "project_id": "P1",
+        "severity": 5,
+        "detail": "Site diary missing for this work item",
+        "rule_id": "MESQA-008",
+        "rule_version": "1.0.0",
+        "ruleset_version": "1.0.0"
+      }
+    ],
+    "P2": [
+      {
+        "record_id": "EV-0017",
+        "defect_type": "quantity_over_contract",
+        "boq_id": "BOQ-005",
+        "project_id": "P2",
+        "severity": 9,
+        "detail": "Quantity 298 exceeds contract 248",
+        "rule_id": "MESQA-005",
+        "rule_version": "1.0.0",
+        "ruleset_version": "1.0.0"
+      },
+      {
+        "record_id": "EV-0030",
+        "defect_type": "missing_test_cert",
+        "boq_id": "BOQ-008",
+        "project_id": "P2",
+        "severity": 9,
+        "detail": "Test report has no certificate id",
+        "rule_id": "MESQA-001",
+        "rule_version": "1.0.0",
+        "ruleset_version": "1.0.0"
+      },
+      {
+        "record_id": "EV-0066",
+        "defect_type": "test_after_acceptance",
+        "boq_id": "BOQ-017",
+        "project_id": "P2",
+        "severity": 9,
+        "detail": "Test 2026-10-10 after acceptance 2026-10-03",
+        "rule_id": "MESQA-007",
+        "rule_version": "1.0.0",
+        "ruleset_version": "1.0.0"
+      },
+      {
+        "record_id": "EV-0008",
+        "defect_type": "missing_signoff",
+        "boq_id": "BOQ-002",
+        "project_id": "P2",
+        "severity": 8,
+        "detail": "Approval has no sign-off",
+        "rule_id": "MESQA-006",
+        "rule_version": "1.0.0",
+        "ruleset_version": "1.0.0"
+      },
+      {
+        "record_id": "EV-0020",
+        "defect_type": "duplicate_photo_hash",
+        "boq_id": "BOQ-005",
+        "project_id": "P2",
+        "severity": 8,
+        "detail": "Photo hash duplicates EV-0004",
+        "rule_id": "MESQA-004",
+        "rule_version": "1.0.0",
+        "ruleset_version": "1.0.0"
+      },
+      {
+        "record_id": "EV-0054",
+        "defect_type": "expired_calibration",
+        "boq_id": "BOQ-014",
+        "project_id": "P2",
+        "severity": 8,
+        "detail": "Calibration expired 2026-09-02 before test 2026-09-07",
+        "rule_id": "MESQA-003",
+        "rule_version": "1.0.0",
+        "ruleset_version": "1.0.0"
+      },
+      {
+        "record_id": "EV-0089",
+        "defect_type": "reused_batch_conflict",
+        "boq_id": "BOQ-023",
+        "project_id": "P2",
+        "severity": 8,
+        "detail": "Batch BATCH-002 already used in P2 as steel",
+        "rule_id": "MESQA-009",
+        "rule_version": "1.0.0",
+        "ruleset_version": "1.0.0"
+      },
+      {
+        "record_id": "EV-0042",
+        "defect_type": "orphaned_report",
+        "boq_id": "BOQ-999",
+        "project_id": "P2",
+        "severity": 7,
+        "detail": "BOQ BOQ-999 not in contract BOQ list",
+        "rule_id": "MESQA-002",
+        "rule_version": "1.0.0",
+        "ruleset_version": "1.0.0"
+      },
+      {
+        "record_id": "EV-0032",
+        "defect_type": "incomplete_handover",
+        "boq_id": "BOQ-008",
+        "project_id": "P2",
+        "severity": 6,
+        "detail": "Handover checklist 14/20",
+        "rule_id": "MESQA-010",
+        "rule_version": "1.0.0",
+        "ruleset_version": "1.0.0"
+      },
+      {
+        "record_id": "EV-0044",
+        "defect_type": "missing_diary",
+        "boq_id": "BOQ-011",
+        "project_id": "P2",
+        "severity": 5,
+        "detail": "Site diary missing for this work item",
+        "rule_id": "MESQA-008",
+        "rule_version": "1.0.0",
+        "ruleset_version": "1.0.0"
+      }
+    ]
+  },
+  "boq_coverage": {
+    "BOQ-001": {
+      "project_id": "P1",
+      "work_item": "RCC foundation",
+      "evidence_records": 4,
+      "exceptions": 0
+    },
+    "BOQ-002": {
+      "project_id": "P2",
+      "work_item": "Brick masonry",
+      "evidence_records": 4,
+      "exceptions": 1
+    },
+    "BOQ-003": {
+      "project_id": "P3",
+      "work_item": "Plastering",
+      "evidence_records": 4,
+      "exceptions": 2
+    },
+    "BOQ-004": {
+      "project_id": "P1",
+      "work_item": "Road surfacing",
+      "evidence_records": 4,
+      "exceptions": 2
+    },
+    "BOQ-005": {
+      "project_id": "P2",
+      "work_item": "Drainage works",
+      "evidence_records": 4,
+      "exceptions": 2
+    },
+    "BOQ-006": {
+      "project_id": "P3",
+      "work_item": "Electrical wiring",
+      "evidence_records": 4,
+      "exceptions": 2
+    },
+    "BOQ-007": {
+      "project_id": "P1",
+      "work_item": "Roof waterproofing",
+      "evidence_records": 4,
+      "exceptions": 2
+    },
+    "BOQ-008": {
+      "project_id": "P2",
+      "work_item": "Floor tiling",
+      "evidence_records": 4,
+      "exceptions": 2
+    },
+    "BOQ-009": {
+      "project_id": "P3",
+      "work_item": "Boundary wall",
+      "evidence_records": 3,
+      "exceptions": 1
+    },
+    "BOQ-010": {
+      "project_id": "P1",
+      "work_item": "Water supply line",
+      "evidence_records": 3,
+      "exceptions": 1
+    },
+    "BOQ-011": {
+      "project_id": "P2",
+      "work_item": "RCC foundation",
+      "evidence_records": 3,
+      "exceptions": 1
+    },
+    "BOQ-012": {
+      "project_id": "P3",
+      "work_item": "Brick masonry",
+      "evidence_records": 4,
+      "exceptions": 2
+    },
+    "BOQ-013": {
+      "project_id": "P1",
+      "work_item": "Plastering",
+      "evidence_records": 4,
+      "exceptions": 2
+    },
+    "BOQ-014": {
+      "project_id": "P2",
+      "work_item": "Road surfacing",
+      "evidence_records": 4,
+      "exceptions": 1
+    },
+    "BOQ-015": {
+      "project_id": "P3",
+      "work_item": "Drainage works",
+      "evidence_records": 4,
+      "exceptions": 1
+    },
+    "BOQ-016": {
+      "project_id": "P1",
+      "work_item": "Electrical wiring",
+      "evidence_records": 4,
+      "exceptions": 1
+    },
+    "BOQ-017": {
+      "project_id": "P2",
+      "work_item": "Roof waterproofing",
+      "evidence_records": 4,
+      "exceptions": 1
+    },
+    "BOQ-018": {
+      "project_id": "P3",
+      "work_item": "Floor tiling",
+      "evidence_records": 4,
+      "exceptions": 0
+    },
+    "BOQ-019": {
+      "project_id": "P1",
+      "work_item": "Boundary wall",
+      "evidence_records": 4,
+      "exceptions": 0
+    },
+    "BOQ-020": {
+      "project_id": "P2",
+      "work_item": "Water supply line",
+      "evidence_records": 4,
+      "exceptions": 0
+    },
+    "BOQ-021": {
+      "project_id": "P3",
+      "work_item": "RCC foundation",
+      "evidence_records": 4,
+      "exceptions": 1
+    },
+    "BOQ-022": {
+      "project_id": "P1",
+      "work_item": "Brick masonry",
+      "evidence_records": 4,
+      "exceptions": 1
+    },
+    "BOQ-023": {
+      "project_id": "P2",
+      "work_item": "Plastering",
+      "evidence_records": 4,
+      "exceptions": 1
+    },
+    "BOQ-024": {
+      "project_id": "P3",
+      "work_item": "Road surfacing",
+      "evidence_records": 4,
+      "exceptions": 0
+    },
+    "BOQ-025": {
+      "project_id": "P1",
+      "work_item": "Drainage works",
+      "evidence_records": 4,
+      "exceptions": 0
+    },
+    "BOQ-026": {
+      "project_id": "P2",
+      "work_item": "Electrical wiring",
+      "evidence_records": 4,
+      "exceptions": 0
+    },
+    "BOQ-027": {
+      "project_id": "P3",
+      "work_item": "Roof waterproofing",
+      "evidence_records": 4,
+      "exceptions": 0
+    },
+    "BOQ-028": {
+      "project_id": "P1",
+      "work_item": "Floor tiling",
+      "evidence_records": 4,
+      "exceptions": 0
+    },
+    "BOQ-029": {
+      "project_id": "P2",
+      "work_item": "Boundary wall",
+      "evidence_records": 4,
+      "exceptions": 0
+    },
+    "BOQ-030": {
+      "project_id": "P3",
+      "work_item": "Water supply line",
+      "evidence_records": 4,
+      "exceptions": 0
+    },
+    "BOQ-031": {
+      "project_id": "P1",
+      "work_item": "RCC foundation",
+      "evidence_records": 4,
+      "exceptions": 0
+    },
+    "BOQ-032": {
+      "project_id": "P2",
+      "work_item": "Brick masonry",
+      "evidence_records": 4,
+      "exceptions": 0
+    },
+    "BOQ-033": {
+      "project_id": "P3",
+      "work_item": "Plastering",
+      "evidence_records": 4,
+      "exceptions": 0
+    },
+    "BOQ-034": {
+      "project_id": "P1",
+      "work_item": "Road surfacing",
+      "evidence_records": 4,
+      "exceptions": 0
+    },
+    "BOQ-035": {
+      "project_id": "P2",
+      "work_item": "Drainage works",
+      "evidence_records": 4,
+      "exceptions": 0
+    },
+    "BOQ-036": {
+      "project_id": "P3",
+      "work_item": "Electrical wiring",
+      "evidence_records": 4,
+      "exceptions": 0
+    },
+    "BOQ-037": {
+      "project_id": "P1",
+      "work_item": "Roof waterproofing",
+      "evidence_records": 4,
+      "exceptions": 0
+    },
+    "BOQ-038": {
+      "project_id": "P2",
+      "work_item": "Floor tiling",
+      "evidence_records": 4,
+      "exceptions": 0
+    },
+    "BOQ-039": {
+      "project_id": "P3",
+      "work_item": "Boundary wall",
+      "evidence_records": 4,
+      "exceptions": 0
+    },
+    "BOQ-040": {
+      "project_id": "P1",
+      "work_item": "Water supply line",
+      "evidence_records": 4,
+      "exceptions": 0
+    },
+    "BOQ-041": {
+      "project_id": "P2",
+      "work_item": "RCC foundation",
+      "evidence_records": 4,
+      "exceptions": 0
+    },
+    "BOQ-042": {
+      "project_id": "P3",
+      "work_item": "Brick masonry",
+      "evidence_records": 4,
+      "exceptions": 0
+    },
+    "BOQ-043": {
+      "project_id": "P1",
+      "work_item": "Plastering",
+      "evidence_records": 4,
+      "exceptions": 0
+    },
+    "BOQ-044": {
+      "project_id": "P2",
+      "work_item": "Road surfacing",
+      "evidence_records": 4,
+      "exceptions": 0
+    },
+    "BOQ-045": {
+      "project_id": "P3",
+      "work_item": "Drainage works",
+      "evidence_records": 4,
+      "exceptions": 0
+    },
+    "BOQ-046": {
+      "project_id": "P1",
+      "work_item": "Electrical wiring",
+      "evidence_records": 4,
+      "exceptions": 0
+    },
+    "BOQ-047": {
+      "project_id": "P2",
+      "work_item": "Roof waterproofing",
+      "evidence_records": 4,
+      "exceptions": 0
+    },
+    "BOQ-048": {
+      "project_id": "P3",
+      "work_item": "Floor tiling",
+      "evidence_records": 4,
+      "exceptions": 0
+    },
+    "BOQ-049": {
+      "project_id": "P1",
+      "work_item": "Boundary wall",
+      "evidence_records": 4,
+      "exceptions": 0
+    },
+    "BOQ-050": {
+      "project_id": "P2",
+      "work_item": "Water supply line",
+      "evidence_records": 4,
+      "exceptions": 0
+    }
+  }
+}

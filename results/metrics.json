@@ -1,0 +1,99 @@
+{
+  "ruleset_version": "1.0.0",
+  "projects": 3,
+  "boq_items": 50,
+  "evidence_records": 200,
+  "seeded_defects": 30,
+  "detections": 30,
+  "true_positives": 30,
+  "false_positives": 0,
+  "false_negatives": 0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "clean_records": 170,
+  "false_positive_rate_on_clean": 0.0,
+  "per_defect_type": {
+    "missing_test_cert": {
+      "seeded": 3,
+      "detected": 3,
+      "true_positives": 3,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "orphaned_report": {
+      "seeded": 3,
+      "detected": 3,
+      "true_positives": 3,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "expired_calibration": {
+      "seeded": 3,
+      "detected": 3,
+      "true_positives": 3,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "duplicate_photo_hash": {
+      "seeded": 3,
+      "detected": 3,
+      "true_positives": 3,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "quantity_over_contract": {
+      "seeded": 3,
+      "detected": 3,
+      "true_positives": 3,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "missing_signoff": {
+      "seeded": 3,
+      "detected": 3,
+      "true_positives": 3,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "test_after_acceptance": {
+      "seeded": 3,
+      "detected": 3,
+      "true_positives": 3,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "missing_diary": {
+      "seeded": 3,
+      "detected": 3,
+      "true_positives": 3,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "reused_batch_conflict": {
+      "seeded": 3,
+      "detected": 3,
+      "true_positives": 3,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "incomplete_handover": {
+      "seeded": 3,
+      "detected": 3,
+      "true_positives": 3,
+      "precision": 1.0,
+      "recall": 1.0
+    }
+  },
+  "hash_chain_valid_on_original": true,
+  "tamper_test": {
+    "tampered_record": "EV-0011",
+    "detected": true,
+    "records_flagged": [
+      "EV-0011"
+    ]
+  },
+  "repeatability": {
+    "identical_output_hash": true,
+    "output_hash": "68105e68e64a5f2cdd399e7001afa90f5fd0abd23c217bbd7623c595e4591fda"
+  }
+}

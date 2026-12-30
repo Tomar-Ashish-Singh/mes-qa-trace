@@ -1,0 +1,31 @@
+severity,defect_type,record_id,boq_id,project_id,detail,rule_id,rule_version,ruleset_version
+9,quantity_over_contract,EV-0009,BOQ-003,P3,Quantity 224 exceeds contract 174,MESQA-005,1.0.0,1.0.0
+9,quantity_over_contract,EV-0013,BOQ-004,P1,Quantity 261 exceeds contract 211,MESQA-005,1.0.0,1.0.0
+9,quantity_over_contract,EV-0017,BOQ-005,P2,Quantity 298 exceeds contract 248,MESQA-005,1.0.0,1.0.0
+9,missing_test_cert,EV-0022,BOQ-006,P3,Test report has no certificate id,MESQA-001,1.0.0,1.0.0
+9,missing_test_cert,EV-0026,BOQ-007,P1,Test report has no certificate id,MESQA-001,1.0.0,1.0.0
+9,missing_test_cert,EV-0030,BOQ-008,P2,Test report has no certificate id,MESQA-001,1.0.0,1.0.0
+9,test_after_acceptance,EV-0058,BOQ-015,P3,Test 2026-10-06 after acceptance 2026-09-29,MESQA-007,1.0.0,1.0.0
+9,test_after_acceptance,EV-0062,BOQ-016,P1,Test 2026-10-08 after acceptance 2026-10-01,MESQA-007,1.0.0,1.0.0
+9,test_after_acceptance,EV-0066,BOQ-017,P2,Test 2026-10-10 after acceptance 2026-10-03,MESQA-007,1.0.0,1.0.0
+8,missing_signoff,EV-0008,BOQ-002,P2,Approval has no sign-off,MESQA-006,1.0.0,1.0.0
+8,duplicate_photo_hash,EV-0020,BOQ-005,P2,Photo hash duplicates EV-0004,MESQA-004,1.0.0,1.0.0
+8,missing_signoff,EV-0024,BOQ-006,P3,Approval has no sign-off,MESQA-006,1.0.0,1.0.0
+8,duplicate_photo_hash,EV-0036,BOQ-009,P3,Photo hash duplicates EV-0004,MESQA-004,1.0.0,1.0.0
+8,missing_signoff,EV-0040,BOQ-010,P1,Approval has no sign-off,MESQA-006,1.0.0,1.0.0
+8,expired_calibration,EV-0046,BOQ-012,P3,Calibration expired 2026-08-29 before test 2026-09-03,MESQA-003,1.0.0,1.0.0
+8,expired_calibration,EV-0050,BOQ-013,P1,Calibration expired 2026-08-31 before test 2026-09-05,MESQA-003,1.0.0,1.0.0
+8,duplicate_photo_hash,EV-0052,BOQ-013,P1,Photo hash duplicates EV-0004,MESQA-004,1.0.0,1.0.0
+8,expired_calibration,EV-0054,BOQ-014,P2,Calibration expired 2026-09-02 before test 2026-09-07,MESQA-003,1.0.0,1.0.0
+8,reused_batch_conflict,EV-0081,BOQ-021,P3,Batch BATCH-002 already used in P2 as steel,MESQA-009,1.0.0,1.0.0
+8,reused_batch_conflict,EV-0085,BOQ-022,P1,Batch BATCH-002 already used in P2 as steel,MESQA-009,1.0.0,1.0.0
+8,reused_batch_conflict,EV-0089,BOQ-023,P2,Batch BATCH-002 already used in P2 as steel,MESQA-009,1.0.0,1.0.0
+7,orphaned_report,EV-0034,BOQ-999,P3,BOQ BOQ-999 not in contract BOQ list,MESQA-002,1.0.0,1.0.0
+7,orphaned_report,EV-0038,BOQ-999,P1,BOQ BOQ-999 not in contract BOQ list,MESQA-002,1.0.0,1.0.0
+7,orphaned_report,EV-0042,BOQ-999,P2,BOQ BOQ-999 not in contract BOQ list,MESQA-002,1.0.0,1.0.0
+6,incomplete_handover,EV-0016,BOQ-004,P1,Handover checklist 14/20,MESQA-010,1.0.0,1.0.0
+6,incomplete_handover,EV-0032,BOQ-008,P2,Handover checklist 14/20,MESQA-010,1.0.0,1.0.0
+6,incomplete_handover,EV-0048,BOQ-012,P3,Handover checklist 14/20,MESQA-010,1.0.0,1.0.0
+5,missing_diary,EV-0012,BOQ-003,P3,Site diary missing for this work item,MESQA-008,1.0.0,1.0.0
+5,missing_diary,EV-0028,BOQ-007,P1,Site diary missing for this work item,MESQA-008,1.0.0,1.0.0
+5,missing_diary,EV-0044,BOQ-011,P2,Site diary missing for this work item,MESQA-008,1.0.0,1.0.0

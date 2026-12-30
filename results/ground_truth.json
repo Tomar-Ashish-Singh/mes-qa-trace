@@ -1,0 +1,152 @@
+[
+  {
+    "record_id": "EV-0022",
+    "defect_type": "missing_test_cert",
+    "boq_id": "BOQ-006"
+  },
+  {
+    "record_id": "EV-0026",
+    "defect_type": "missing_test_cert",
+    "boq_id": "BOQ-007"
+  },
+  {
+    "record_id": "EV-0030",
+    "defect_type": "missing_test_cert",
+    "boq_id": "BOQ-008"
+  },
+  {
+    "record_id": "EV-0034",
+    "defect_type": "orphaned_report",
+    "boq_id": "BOQ-999"
+  },
+  {
+    "record_id": "EV-0038",
+    "defect_type": "orphaned_report",
+    "boq_id": "BOQ-999"
+  },
+  {
+    "record_id": "EV-0042",
+    "defect_type": "orphaned_report",
+    "boq_id": "BOQ-999"
+  },
+  {
+    "record_id": "EV-0046",
+    "defect_type": "expired_calibration",
+    "boq_id": "BOQ-012"
+  },
+  {
+    "record_id": "EV-0050",
+    "defect_type": "expired_calibration",
+    "boq_id": "BOQ-013"
+  },
+  {
+    "record_id": "EV-0054",
+    "defect_type": "expired_calibration",
+    "boq_id": "BOQ-014"
+  },
+  {
+    "record_id": "EV-0020",
+    "defect_type": "duplicate_photo_hash",
+    "boq_id": "BOQ-005"
+  },
+  {
+    "record_id": "EV-0036",
+    "defect_type": "duplicate_photo_hash",
+    "boq_id": "BOQ-009"
+  },
+  {
+    "record_id": "EV-0052",
+    "defect_type": "duplicate_photo_hash",
+    "boq_id": "BOQ-013"
+  },
+  {
+    "record_id": "EV-0009",
+    "defect_type": "quantity_over_contract",
+    "boq_id": "BOQ-003"
+  },
+  {
+    "record_id": "EV-0013",
+    "defect_type": "quantity_over_contract",
+    "boq_id": "BOQ-004"
+  },
+  {
+    "record_id": "EV-0017",
+    "defect_type": "quantity_over_contract",
+    "boq_id": "BOQ-005"
+  },
+  {
+    "record_id": "EV-0008",
+    "defect_type": "missing_signoff",
+    "boq_id": "BOQ-002"
+  },
+  {
+    "record_id": "EV-0024",
+    "defect_type": "missing_signoff",
+    "boq_id": "BOQ-006"
+  },
+  {
+    "record_id": "EV-0040",
+    "defect_type": "missing_signoff",
+    "boq_id": "BOQ-010"
+  },
+  {
+    "record_id": "EV-0058",
+    "defect_type": "test_after_acceptance",
+    "boq_id": "BOQ-015"
+  },
+  {
+    "record_id": "EV-0062",
+    "defect_type": "test_after_acceptance",
+    "boq_id": "BOQ-016"
+  },
+  {
+    "record_id": "EV-0066",
+    "defect_type": "test_after_acceptance",
+    "boq_id": "BOQ-017"
+  },
+  {
+    "record_id": "EV-0012",
+    "defect_type": "missing_diary",
+    "boq_id": "BOQ-003"
+  },
+  {
+    "record_id": "EV-0028",
+    "defect_type": "missing_diary",
+    "boq_id": "BOQ-007"
+  },
+  {
+    "record_id": "EV-0044",
+    "defect_type": "missing_diary",
+    "boq_id": "BOQ-011"
+  },
+  {
+    "record_id": "EV-0081",
+    "defect_type": "reused_batch_conflict",
+    "boq_id": "BOQ-021"
+  },
+  {
+    "record_id": "EV-0085",
+    "defect_type": "reused_batch_conflict",
+    "boq_id": "BOQ-022"
+  },
+  {
+    "record_id": "EV-0089",
+    "defect_type": "reused_batch_conflict",
+    "boq_id": "BOQ-023"
+  },
+  {
+    "record_id": "EV-0016",
+    "defect_type": "incomplete_handover",
+    "boq_id": "BOQ-004"
+  },
+  {
+    "record_id": "EV-0032",
+    "defect_type": "incomplete_handover",
+    "boq_id": "BOQ-008"
+  },
+  {
+    "record_id": "EV-0048",
+    "defect_type": "incomplete_handover",
+    "boq_id": "BOQ-012"
+  }
+]

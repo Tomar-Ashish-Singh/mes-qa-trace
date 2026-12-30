@@ -1,0 +1,10 @@
+{
+  "demo_seconds": 0.093,
+  "python": "3.12.3",
+  "platform": "Linux-7.0.0-58-generic-x86_64-with-glibc2.39",
+  "precision": 1.0,
+  "recall": 1.0,
+  "detections": 30,
+  "false_positives": 0,
+  "note": "Synthetic seeded-defect benchmark; pipeline proof only."
+}
