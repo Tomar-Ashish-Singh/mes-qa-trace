@@ -140,6 +140,8 @@ Full design: [ARCHITECTURE.md](ARCHITECTURE.md) ·
 | Exception ranking (T4 / CPU) | **0.8167 / 0.6833** |
 | Tests | **39/39 pass** |
 
+Note on ranking: the CPU (0.6833) vs Colab T4 (0.8167) gap is from the offline ML ranking experiments. In the mobile app, rule-based severity is primary — the deterministic rule engine decides severity and the exception queue order. ML ranking is assistive only and no quantized ML model decides outcomes on-device.
+
 <table>
   <tr>
     <td align="center" width="50%">
