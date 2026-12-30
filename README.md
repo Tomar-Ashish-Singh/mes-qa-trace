@@ -252,7 +252,6 @@ M3 offline Android · M4 evidence linkage · M5 OCR benchmark · M6 rules/anomal
 M7 authorised e-MB read-only import · M8 audit workflow · M9 pilot prep ·
 M10 controlled pilot · M11 independent validation · M12 deployment candidate.
 
-Budget (iDEX): Rs 25 lakh grant / Rs 50 lakh total; matching **unconfirmed**.
 
 ## Current stage
 
@@ -265,7 +264,7 @@ controlled pilot. See the roadmap above.
 
 MES data synthetic + AG News real proxy · no MES user validation · novelty is a product/workflow
 hypothesis vs MES e-MB, not proven patent claim · OCR on real scans unproven ·
-matching finance unsecured.
+pilot partner to be confirmed.
 
 ## Docs
 

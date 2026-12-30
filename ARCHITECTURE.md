@@ -1,7 +1,7 @@
 # MES-QA TRACE — Proposed Production Architecture
 
 Status: proposed production architecture for a prototype under controlled evaluation. Components below marked proposed are design, not shipped code. Not defence-grade, no MES user validation yet,
-novelty unproven, matching unconfirmed. Synthetic data only in this repo.
+novelty unproven. Synthetic data only in this repo.
 
 ## 1. Principles
 - Offline-first: site has no connectivity assumption; capture never blocks on network.
