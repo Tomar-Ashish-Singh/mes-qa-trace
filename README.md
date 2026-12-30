@@ -6,6 +6,8 @@
 
 **Rules decide · ML ranks · Engineers dispose**
 
+![Android](https://img.shields.io/badge/Android-1.0.12-3DDC84?style=for-the-badge&logo=android&logoColor=white)
+![Offline](https://img.shields.io/badge/offline-no%20INTERNET%20permission-blue?style=for-the-badge)
 ![Python](https://img.shields.io/badge/Python-3.10%2B-blue?style=for-the-badge&logo=python&logoColor=white)
 ![Tests](https://img.shields.io/badge/tests-39%2F39%20passing-brightgreen?style=for-the-badge)
 ![Domain](https://img.shields.io/badge/domain-defence%20construction%20(MES)-orange?style=for-the-badge)
@@ -18,24 +20,39 @@
 </div>
 
 > Built for the **iDEX Open Challenge** for Military Engineer Services (MES)
-> quality assurance. Current stage: controlled pilot prototype — demo data is
-> synthetic, with the ML pipeline also evaluated on real public proxy data
-> below. Real-data ingestion (`ml/real_data.py`) is ready for an authorized
-> MES pilot.
+> quality assurance. A working Android app is now available as a
+> controlled-evaluation candidate (below), alongside the Python rule engine,
+> reference API and ML pipeline in this repository. Demo data is synthetic,
+> with the ML pipeline also evaluated on real public proxy data. Real-data
+> ingestion (`ml/real_data.py`) is ready for an authorized MES pilot.
+
+---
+
+## Android App — MES-QA TRACE 1.0.12
+
+A working Android application is available as a **controlled-evaluation candidate**.
+
+- **Download:** [MES-QA-TRACE-1.0.12.apk](https://github.com/Tomar-Ashish-Singh/mes-qa-trace/releases/download/v1.0.12/MES-QA-TRACE-1.0.12.apk) · [Release notes](https://github.com/Tomar-Ashish-Singh/mes-qa-trace/releases/tag/v1.0.12)
+- **Package:** `space.kryvond.mesqatrace` · **Size:** 15 MB · **Android:** 8.0+
+- **Permissions:** CAMERA only — no INTERNET, completely offline
+- **SHA256:** `9542ff2f294b102213deed9a46bed7f3a66d1db46bdad5a901d2e103476f4f06`
+- Hindi/English, camera/gallery capture, offline OCR, image certificate classifier, structured projects/BOQ/evidence/exceptions/approvals, audit trail, human approval, JSON+CSV export, import/restore.
+- Synthetic ML clearly labelled. No MES validation yet.
 
 ---
 
 ## Contents
 
+- [Android App — MES-QA TRACE 1.0.12](#android-app--mes-qa-trace-1012)
 - [The problem](#the-problem)
 - [The solution](#the-solution)
 - [Features](#features)
-- [Proposed production architecture](#proposed-production-architecture)
+- [Architecture](#architecture)
 - [Measured results (synthetic)](#measured-results-synthetic)
 - [Real public proxy evaluation](#real-public-proxy-evaluation-ag-news--not-mes-data)
-- [Quickstart](#quickstart)
-- [Project structure](#project-structure)
-- [Roadmap](#roadmap-12-months)
+- [How to run](#how-to-run)
+- [Repository structure](#repository-structure)
+- [Roadmap](#roadmap)
 - [Current stage](#current-stage)
 - [Limitations](#limitations)
 - [Docs](#docs)
@@ -50,9 +67,7 @@ inspection reports, approvals, site photos, diaries, handover checklists.
 The link between a BOQ work item and its evidence breaks predictably:
 missing/orphaned test certificates, expired calibration, reused photos,
 quantity over contract, missing sign-off, test after acceptance, missing
-diary, reused batch conflicts, incomplete handover. Public audit reporting
-has flagged documentation gaps weakening contractor accountability, including
-abandoned accommodation worth **Rs 166.16 crore** cited in audit findings.
+diary, reused batch conflicts, incomplete handover.
 
 **Named user:** MES Garrison Engineers, Assistant Garrison Engineers and
 quality staff answering for every work item: *where is the evidence, is it
@@ -63,7 +78,10 @@ valid, and what is missing?*
 MES-QA TRACE links every BOQ item to its evidence and runs a deterministic
 rule engine over the linked evidence. ML only assists (document
 classification, field extraction, exception ranking). It never certifies
-construction quality, approves payment, or proves a photo truthful.
+construction quality, approves payment, or proves a photo truthful. The
+Android app brings the same workflow to the site: capture evidence offline,
+structure it against projects and BOQ items, review exceptions, record human
+approvals, and export an audit-ready pack — with no network connection.
 
 <div align="center">
 <img src="docs/assets/workflow.png" alt="MES-QA TRACE workflow" width="100%">
@@ -73,6 +91,7 @@ construction quality, approves payment, or proves a photo truthful.
 
 | Feature | What it does |
 |---|---|
+| **Android app (1.0.12)** | Offline-first capture in Hindi/English: camera/gallery, offline OCR, image certificate classifier, structured projects/BOQ/evidence/exceptions/approvals, audit trail, human approval, JSON+CSV export, import/restore |
 | **Evidence graph** | Projects, BOQ, batches, tests, inspections, approvals, photos, diary, handover — linked per work item |
 | **10 defect rules** | Deterministic checks with a severity-ranked exception queue |
 | **Hash-based integrity** | SHA-256 hash chain; alteration after hashing is detectable *if* the original hash anchor is trusted (see [SECURITY.md](SECURITY.md) trust assumptions; not "tamper-proof") |
@@ -84,9 +103,12 @@ construction quality, approves payment, or proves a photo truthful.
 <img src="docs/assets/architecture.png" alt="MES-QA TRACE architecture" width="100%">
 </div>
 
-## Proposed production architecture
+## Architecture
 
-The diagram below is the **proposed** production architecture. What runs today is the Python rule engine, reference API, ML baselines and notebooks in this repo — Android app, PostgreSQL/MinIO/Redis deployment and OIDC/RBAC are design, not shipped code.
+What runs today: the Android app (controlled-evaluation candidate), the
+Python rule engine, the reference API, ML baselines and notebooks in this
+repo. The diagram below is the **proposed** production architecture —
+PostgreSQL/MinIO/Redis deployment and OIDC/RBAC are design, not shipped code.
 
 ```mermaid
 flowchart LR
@@ -193,9 +215,16 @@ makes leakage-safe **group train/validation/test splits by project** with a
 data-quality report. Fictitious format sample: `data/sample_evidence.csv`
 (labelled sample, not real MES data).
 
-## Quickstart
+## How to run
 
-### Local
+### Android app
+
+Download [MES-QA-TRACE-1.0.12.apk](https://github.com/Tomar-Ashish-Singh/mes-qa-trace/releases/download/v1.0.12/MES-QA-TRACE-1.0.12.apk)
+from the [v1.0.12 release](https://github.com/Tomar-Ashish-Singh/mes-qa-trace/releases/tag/v1.0.12),
+verify the SHA256 above, and install on Android 8.0+. The app works
+completely offline; the only permission it requests is CAMERA.
+
+### Local (Python)
 
 ```bash
 git clone https://github.com/Tomar-Ashish-Singh/mes-qa-trace.git
@@ -226,7 +255,7 @@ curl -X POST http://127.0.0.1:8080/sync/batch -H 'Content-Type: application/json
   -d '{"records":[{"client_uuid":"u1","type":"photo","sha256":"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"}]}'
 ```
 
-## Project structure
+## Repository structure
 
 ```
 mes-qa-trace/
@@ -242,29 +271,30 @@ mes-qa-trace/
 ├── data/sample_evidence.csv   # fictitious format sample
 ├── tests/                     # 39 tests
 ├── docker-compose.yml  Dockerfile  Makefile  pyproject.toml
-└── ARCHITECTURE.md  SECURITY.md  CHANGELOG.md  LICENSE
+└── ARCHITECTURE.md  SECURITY.md  CHANGELOG.md
 ```
 
-## Roadmap (12 months)
+## Roadmap
 
-M1 MES workflow discovery (≥5 interviews — critical gate) · M2 schema/security ·
-M3 offline Android · M4 evidence linkage · M5 OCR benchmark · M6 rules/anomaly ·
-M7 authorised e-MB read-only import · M8 audit workflow · M9 pilot prep ·
-M10 controlled pilot · M11 independent validation · M12 deployment candidate.
-
+MES workflow discovery with users · schema/security hardening · evidence
+linkage · OCR benchmark on real scans · rules/anomaly refinement ·
+authorised e-MB read-only import · audit workflow · controlled pilot ·
+independent validation · deployment candidate. The offline Android app
+(1.0.12) is shipped as a controlled-evaluation candidate.
 
 ## Current stage
 
-Working today: rule engine, evidence graph, hash-chain integrity, audit pack,
-reference API, ML assist and notebooks. Next milestones: MES user validation,
-real-record/OCR evaluation, Android offline capture, OIDC/RBAC, and a
-controlled pilot. See the roadmap above.
+Working today: Android app 1.0.12 (controlled-evaluation candidate), rule
+engine, evidence graph, hash-chain integrity, audit pack, reference API, ML
+assist and notebooks. Not yet done: MES user validation, real-record/OCR
+evaluation, OIDC/RBAC and a controlled pilot.
 
 ## Limitations
 
-MES data synthetic + AG News real proxy · no MES user validation · novelty is a product/workflow
-hypothesis vs MES e-MB, not proven patent claim · OCR on real scans unproven ·
-pilot partner to be confirmed.
+MES data synthetic + AG News real proxy · no MES user validation yet ·
+novelty is a product/workflow hypothesis vs MES e-MB, not a proven patent
+claim · OCR on real scans unproven · pilot partner to be confirmed ·
+production backend deployment is design, not shipped code.
 
 ## Docs
 
