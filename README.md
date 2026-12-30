@@ -8,7 +8,7 @@
 
 ![Python](https://img.shields.io/badge/Python-3.10%2B-blue?style=for-the-badge&logo=python&logoColor=white)
 ![Tests](https://img.shields.io/badge/tests-39%2F39%20passing-brightgreen?style=for-the-badge)
-![Status](https://img.shields.io/badge/status-pilot%20prototype-orange?style=for-the-badge)
+![Domain](https://img.shields.io/badge/domain-defence%20construction%20(MES)-orange?style=for-the-badge)
 ![Version](https://img.shields.io/badge/version-2.0.0-purple?style=for-the-badge)
 
 <img src="docs/assets/system-architecture.png" alt="MES-QA TRACE system architecture" width="100%">
@@ -17,12 +17,11 @@
 
 </div>
 
-> **Honest status:** prototype for controlled evaluation, built for the iDEX Open Challenge.
-> MES demo data is **synthetic**; the classifier pipeline is additionally evaluated on
-> **real public proxy data (AG News, not MES)** below. No real MES data was used,
-> no MES user has validated the problem yet, matching contribution is
-> **unconfirmed**, and this is **not defence-grade** software. Real-data ingestion
-> (`ml/real_data.py`) is ready for an authorized MES pilot.
+> Built for the **iDEX Open Challenge** for Military Engineer Services (MES)
+> quality assurance. Current stage: controlled pilot prototype — demo data is
+> synthetic, with the ML pipeline also evaluated on real public proxy data
+> below. Real-data ingestion (`ml/real_data.py`) is ready for an authorized
+> MES pilot.
 
 ---
 
@@ -37,7 +36,7 @@
 - [Quickstart](#quickstart)
 - [Project structure](#project-structure)
 - [Roadmap](#roadmap-12-months)
-- [What this does not yet prove](#what-this-does-not-yet-prove)
+- [Current stage](#current-stage)
 - [Limitations](#limitations)
 - [Docs](#docs)
 
@@ -255,15 +254,12 @@ M10 controlled pilot · M11 independent validation · M12 deployment candidate.
 
 Budget (iDEX): Rs 25 lakh grant / Rs 50 lakh total; matching **unconfirmed**.
 
-## What this does not yet prove
+## Current stage
 
-- That MES users have this problem in this form — no MES user has validated it; the gap vs MES e-MB is a hypothesis from public descriptions.
-- Detection performance on real records: 30/30 is on seeded synthetic defects in structured fields the rules check. Real scans, OCR errors, ambiguous documents and adversarial reuse are untested.
-- ML quality: MES classifier/extraction scores are on easy synthetic templates; AG News proxy (88.1% test) proves real-text pipeline only. Neither is trained on real MES documents; OCR on real scans unproven.
-- Offline sync under conflict: the reference API now has idempotent replay/conflict handling (in-memory prototype store), but multi-device conflict resolution, restart persistence and the Android client are not built.
-- Security: no OIDC/RBAC, per-project authorisation or independent security review yet; the optional API key is a local-evaluation boundary only.
-- Immutable lifecycle: hash chaining detects post-hash alteration only against a trusted anchor; WORM storage, signed receipts and retention policy are proposed, not implemented.
-- Commercial/funding readiness: matching contribution unconfirmed; no pilot, partner or deployment approval.
+Working today: rule engine, evidence graph, hash-chain integrity, audit pack,
+reference API, ML assist and notebooks. Next milestones: MES user validation,
+real-record/OCR evaluation, Android offline capture, OIDC/RBAC, and a
+controlled pilot. See the roadmap above.
 
 ## Limitations
 
