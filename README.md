@@ -110,18 +110,15 @@ Python rule engine, the reference API, ML baselines and notebooks in this
 repo. The diagram below is the **proposed** production architecture —
 PostgreSQL/MinIO/Redis deployment and OIDC/RBAC are design, not shipped code.
 
-```mermaid
-flowchart LR
-    A[Android capture<br/>offline, hash chain] -->|idempotent sync| B[Sync API<br/>auth, RBAC]
-    B --> C[Evidence service]
-    C --> D[(PostgreSQL)]
-    C --> E[(MinIO / S3)]
-    C --> F[OCR / ML workers<br/>Redis queue]
-    F --> G[Validation engine<br/>10 rules]
-    G --> H[Exception dashboard]
-    H --> I[Engineer review]
-    I --> J[Audit pack PDF/ZIP]
-```
+**Flow:** Android capture (offline, hash chain) → Sync API (auth, RBAC) →
+Evidence service → OCR / ML workers (Redis queue) → Validation engine
+(10 rules) → Exception dashboard → Engineer review → Audit pack (PDF/ZIP)
+
+**Storage:** PostgreSQL (evidence graph) · MinIO / S3 (original evidence)
+
+<div align="center">
+<img src="docs/assets/system-architecture.png" alt="MES-QA TRACE proposed production architecture" width="100%">
+</div>
 
 Full design: [ARCHITECTURE.md](ARCHITECTURE.md) ·
 [System architecture PNG](docs/assets/system-architecture.png) ·
