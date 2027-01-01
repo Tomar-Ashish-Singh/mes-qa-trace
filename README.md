@@ -11,7 +11,7 @@
 ![Python](https://img.shields.io/badge/Python-3.10%2B-blue?style=for-the-badge&logo=python&logoColor=white)
 ![Tests](https://img.shields.io/badge/tests-39%2F39%20passing-brightgreen?style=for-the-badge)
 ![Domain](https://img.shields.io/badge/domain-defence%20construction%20(MES)-orange?style=for-the-badge)
-![Version](https://img.shields.io/badge/version-2.0.0-purple?style=for-the-badge)
+![Version](https://img.shields.io/badge/version-1.0.12-purple?style=for-the-badge)
 
 <img src="docs/assets/system-architecture.png" alt="MES-QA TRACE system architecture" width="100%">
 
